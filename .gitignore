@@ -1,0 +1,38 @@
+# Environment variables and API secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and test files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# React/Vite build files
+frontend/dist/
+dist/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated uploads and temporary files
+data/uploads/
+*.log
+
+# Local backup file - do not commit
+frontend/src/Multimodal_App_BatchReset.jsx
